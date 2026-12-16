@@ -1,0 +1,211 @@
+C:\Users\GABERA\source\repos\wpf-workspace\SchoolReport\SchoolReport\bin\Debug\SchoolReport.exe.config
+C:\Users\GABERA\source\repos\wpf-workspace\SchoolReport\SchoolReport\bin\Debug\SchoolReport.exe
+C:\Users\GABERA\source\repos\wpf-workspace\SchoolReport\SchoolReport\bin\Debug\SchoolReport.pdb
+C:\Users\GABERA\source\repos\wpf-workspace\SchoolReport\SchoolReport\obj\Debug\SchoolReport.csproj.AssemblyReference.cache
+C:\Users\GABERA\source\repos\wpf-workspace\SchoolReport\SchoolReport\obj\Debug\SchoolReport.csproj.SuggestedBindingRedirects.cache
+C:\Users\GABERA\source\repos\wpf-workspace\SchoolReport\SchoolReport\obj\Debug\MainWindow.g.cs
+C:\Users\GABERA\source\repos\wpf-workspace\SchoolReport\SchoolReport\obj\Debug\App.g.cs
+C:\Users\GABERA\source\repos\wpf-workspace\SchoolReport\SchoolReport\obj\Debug\SchoolReport_MarkupCompile.cache
+C:\Users\GABERA\source\repos\wpf-workspace\SchoolReport\SchoolReport\obj\Debug\SchoolReport_MarkupCompile.lref
+C:\Users\GABERA\source\repos\wpf-workspace\SchoolReport\SchoolReport\obj\Debug\MainWindow.baml
+C:\Users\GABERA\source\repos\wpf-workspace\SchoolReport\SchoolReport\obj\Debug\SchoolReport.g.resources
+C:\Users\GABERA\source\repos\wpf-workspace\SchoolReport\SchoolReport\obj\Debug\SchoolReport.Properties.Resources.resources
+C:\Users\GABERA\source\repos\wpf-workspace\SchoolReport\SchoolReport\obj\Debug\SchoolReport.csproj.GenerateResource.cache
+C:\Users\GABERA\source\repos\wpf-workspace\SchoolReport\SchoolReport\obj\Debug\SchoolReport.csproj.CoreCompileInputs.cache
+C:\Users\GABERA\source\repos\wpf-workspace\SchoolReport\SchoolReport\obj\Debug\SchoolReport.exe
+C:\Users\GABERA\source\repos\wpf-workspace\SchoolReport\SchoolReport\obj\Debug\SchoolReport.pdb
+C:\Users\GABERA\source\repos\wpf-workspace\SchoolReport\SchoolReport\bin\Debug\EntityFramework.dll
+C:\Users\GABERA\source\repos\wpf-workspace\SchoolReport\SchoolReport\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\GABERA\source\repos\wpf-workspace\SchoolReport\SchoolReport\bin\Debug\System.Data.SQLite.dll
+C:\Users\GABERA\source\repos\wpf-workspace\SchoolReport\SchoolReport\bin\Debug\System.Data.SQLite.EF6.dll
+C:\Users\GABERA\source\repos\wpf-workspace\SchoolReport\SchoolReport\bin\Debug\System.Data.SQLite.Linq.dll
+C:\Users\GABERA\source\repos\wpf-workspace\SchoolReport\SchoolReport\bin\Debug\EntityFramework.xml
+C:\Users\GABERA\source\repos\wpf-workspace\SchoolReport\SchoolReport\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\GABERA\source\repos\wpf-workspace\SchoolReport\SchoolReport\bin\Debug\System.Data.SQLite.xml
+C:\Users\GABERA\source\repos\wpf-workspace\SchoolReport\SchoolReport\obj\Debug\SchoolReport.csproj.CopyComplete
+C:\Users\GABERA\source\repos\wpf-workspace\SchoolReport\SchoolReport\obj\Debug\Views\NoteView.g.cs
+C:\Users\GABERA\source\repos\wpf-workspace\SchoolReport\SchoolReport\obj\Debug\Views\ReportView.g.cs
+C:\Users\GABERA\source\repos\wpf-workspace\SchoolReport\SchoolReport\obj\Debug\Views\NoteView.baml
+C:\Users\GABERA\source\repos\wpf-workspace\SchoolReport\SchoolReport\obj\Debug\Views\ReportView.baml
+C:\Users\GABERA\source\repos\wpf-workspace\SchoolReport\SchoolReport\obj\Debug\SchoolReport.csproj.ResolveComReference.cache
+C:\Users\GABERA\source\repos\wpf-workspace\SchoolReport\SchoolReport\obj\Debug\Style\MainStyle.baml
+C:\Users\GABERA\source\repos\wpf-workspace\SchoolReport\SchoolReport\obj\Debug\App.baml
+C:\Users\GABERA\source\repos\wpf-workspace\SchoolReport\SchoolReport\obj\Debug\Views\testestest.g.cs
+C:\Users\GABERA\source\repos\wpf-workspace\SchoolReport\SchoolReport\obj\Debug\Views\testestest.baml
+C:\Users\GABERA\source\repos\wpf-workspace\SchoolReport\SchoolReport\obj\Debug\GeneratedInternalTypeHelper.g.cs
+C:\Users\GABERA\source\repos\wpf-workspace\SchoolReport\SchoolReport\obj\Debug\Style\CtrlTabControl.baml
+C:\Users\GABERA\source\repos\wpf-workspace\SchoolReport\SchoolReport\obj\Debug\Style\CtrlTabItem.baml
+C:\Users\GABERA\source\repos\wpf-workspace\SchoolReport\SchoolReport\obj\Debug\Style\ButtonStyle.baml
+C:\Users\GABERA\source\repos\wpf-workspace\SchoolReport\SchoolReport\obj\Debug\SchoolReport.Lookup.IconLookup.resources
+C:\Users\GABERA\source\repos\wpf-workspace\SchoolReport\SchoolReport\obj\Debug\Style\SideBarStyleButton.baml
+C:\Users\GABERA\source\repos\wpf-workspace\SchoolReport\SchoolReport\obj\Debug\Views\StatusView.g.cs
+C:\Users\GABERA\source\repos\wpf-workspace\SchoolReport\SchoolReport\obj\Debug\Views\StatusView.baml
+C:\Users\GABERA\source\repos\SchoolReport\SchoolReport\bin\Debug\SchoolReport.exe.config
+C:\Users\GABERA\source\repos\SchoolReport\SchoolReport\bin\Debug\SchoolReport.exe
+C:\Users\GABERA\source\repos\SchoolReport\SchoolReport\bin\Debug\SchoolReport.pdb
+C:\Users\GABERA\source\repos\SchoolReport\SchoolReport\bin\Debug\EntityFramework.dll
+C:\Users\GABERA\source\repos\SchoolReport\SchoolReport\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\GABERA\source\repos\SchoolReport\SchoolReport\bin\Debug\System.Data.SQLite.dll
+C:\Users\GABERA\source\repos\SchoolReport\SchoolReport\bin\Debug\System.Data.SQLite.EF6.dll
+C:\Users\GABERA\source\repos\SchoolReport\SchoolReport\bin\Debug\System.Data.SQLite.Linq.dll
+C:\Users\GABERA\source\repos\SchoolReport\SchoolReport\bin\Debug\EntityFramework.xml
+C:\Users\GABERA\source\repos\SchoolReport\SchoolReport\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\GABERA\source\repos\SchoolReport\SchoolReport\bin\Debug\System.Data.SQLite.xml
+C:\Users\GABERA\source\repos\SchoolReport\SchoolReport\obj\Debug\SchoolReport.csproj.AssemblyReference.cache
+C:\Users\GABERA\source\repos\SchoolReport\SchoolReport\obj\Debug\SchoolReport.csproj.SuggestedBindingRedirects.cache
+C:\Users\GABERA\source\repos\SchoolReport\SchoolReport\obj\Debug\SchoolReport.csproj.ResolveComReference.cache
+C:\Users\GABERA\source\repos\SchoolReport\SchoolReport\obj\Debug\Style\ButtonStyle.baml
+C:\Users\GABERA\source\repos\SchoolReport\SchoolReport\obj\Debug\Style\MainStyle.baml
+C:\Users\GABERA\source\repos\SchoolReport\SchoolReport\obj\Debug\Style\SideBarStyleButton.baml
+C:\Users\GABERA\source\repos\SchoolReport\SchoolReport\obj\Debug\MainWindow.g.cs
+C:\Users\GABERA\source\repos\SchoolReport\SchoolReport\obj\Debug\Views\NoteView.g.cs
+C:\Users\GABERA\source\repos\SchoolReport\SchoolReport\obj\Debug\Views\ReportView.g.cs
+C:\Users\GABERA\source\repos\SchoolReport\SchoolReport\obj\Debug\Views\StatusView.g.cs
+C:\Users\GABERA\source\repos\SchoolReport\SchoolReport\obj\Debug\Views\testestest.g.cs
+C:\Users\GABERA\source\repos\SchoolReport\SchoolReport\obj\Debug\App.g.cs
+C:\Users\GABERA\source\repos\SchoolReport\SchoolReport\obj\Debug\GeneratedInternalTypeHelper.g.cs
+C:\Users\GABERA\source\repos\SchoolReport\SchoolReport\obj\Debug\SchoolReport_MarkupCompile.cache
+C:\Users\GABERA\source\repos\SchoolReport\SchoolReport\obj\Debug\SchoolReport_MarkupCompile.lref
+C:\Users\GABERA\source\repos\SchoolReport\SchoolReport\obj\Debug\App.baml
+C:\Users\GABERA\source\repos\SchoolReport\SchoolReport\obj\Debug\MainWindow.baml
+C:\Users\GABERA\source\repos\SchoolReport\SchoolReport\obj\Debug\Style\CtrlTabControl.baml
+C:\Users\GABERA\source\repos\SchoolReport\SchoolReport\obj\Debug\Style\CtrlTabItem.baml
+C:\Users\GABERA\source\repos\SchoolReport\SchoolReport\obj\Debug\Views\NoteView.baml
+C:\Users\GABERA\source\repos\SchoolReport\SchoolReport\obj\Debug\Views\ReportView.baml
+C:\Users\GABERA\source\repos\SchoolReport\SchoolReport\obj\Debug\Views\StatusView.baml
+C:\Users\GABERA\source\repos\SchoolReport\SchoolReport\obj\Debug\Views\testestest.baml
+C:\Users\GABERA\source\repos\SchoolReport\SchoolReport\obj\Debug\SchoolReport.g.resources
+C:\Users\GABERA\source\repos\SchoolReport\SchoolReport\obj\Debug\SchoolReport.Lookup.IconLookup.resources
+C:\Users\GABERA\source\repos\SchoolReport\SchoolReport\obj\Debug\SchoolReport.Properties.Resources.resources
+C:\Users\GABERA\source\repos\SchoolReport\SchoolReport\obj\Debug\SchoolReport.csproj.GenerateResource.cache
+C:\Users\GABERA\source\repos\SchoolReport\SchoolReport\obj\Debug\SchoolReport.csproj.CoreCompileInputs.cache
+C:\Users\GABERA\source\repos\SchoolReport\SchoolReport\obj\Debug\SchoolReport.csproj.CopyComplete
+C:\Users\GABERA\source\repos\SchoolReport\SchoolReport\obj\Debug\SchoolReport.exe
+C:\Users\GABERA\source\repos\SchoolReport\SchoolReport\obj\Debug\SchoolReport.pdb
+C:\Users\GABERA\Desktop\SchoolReport\SchoolReport\obj\Debug\SchoolReport.csproj.AssemblyReference.cache
+C:\Users\GABERA\Desktop\SchoolReport\SchoolReport\obj\Debug\SchoolReport.csproj.ResolveComReference.cache
+C:\Users\GABERA\Desktop\SchoolReport\SchoolReport\obj\Debug\Style\ButtonStyle.baml
+C:\Users\GABERA\Desktop\SchoolReport\SchoolReport\obj\Debug\Style\MainStyle.baml
+C:\Users\GABERA\Desktop\SchoolReport\SchoolReport\obj\Debug\Style\SideBarStyleButton.baml
+C:\Users\GABERA\Desktop\SchoolReport\SchoolReport\obj\Debug\MainWindow.g.cs
+C:\Users\GABERA\Desktop\SchoolReport\SchoolReport\obj\Debug\Views\NoteView.g.cs
+C:\Users\GABERA\Desktop\SchoolReport\SchoolReport\obj\Debug\Views\ReportView.g.cs
+C:\Users\GABERA\Desktop\SchoolReport\SchoolReport\obj\Debug\Views\StatusView.g.cs
+C:\Users\GABERA\Desktop\SchoolReport\SchoolReport\obj\Debug\Views\testestest.g.cs
+C:\Users\GABERA\Desktop\SchoolReport\SchoolReport\obj\Debug\App.g.cs
+C:\Users\GABERA\Desktop\SchoolReport\SchoolReport\obj\Debug\GeneratedInternalTypeHelper.g.cs
+C:\Users\GABERA\Desktop\SchoolReport\SchoolReport\obj\Debug\SchoolReport_MarkupCompile.cache
+C:\Users\GABERA\Desktop\SchoolReport\SchoolReport\obj\Debug\SchoolReport_MarkupCompile.lref
+C:\Users\GABERA\Desktop\SchoolReport\SchoolReport\obj\Debug\SchoolReport.exe
+C:\Users\GABERA\Desktop\SchoolReport\SchoolReport\obj\Debug\SchoolReport.pdb
+C:\Users\GABERA\Desktop\SchoolReport\SchoolReport\bin\Debug\SchoolReport.exe.config
+C:\Users\GABERA\Desktop\SchoolReport\SchoolReport\bin\Debug\SchoolReport.exe
+C:\Users\GABERA\Desktop\SchoolReport\SchoolReport\bin\Debug\SchoolReport.pdb
+C:\Users\GABERA\Desktop\SchoolReport\SchoolReport\bin\Debug\EntityFramework.dll
+C:\Users\GABERA\Desktop\SchoolReport\SchoolReport\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\GABERA\Desktop\SchoolReport\SchoolReport\bin\Debug\System.Data.SQLite.dll
+C:\Users\GABERA\Desktop\SchoolReport\SchoolReport\bin\Debug\System.Data.SQLite.EF6.dll
+C:\Users\GABERA\Desktop\SchoolReport\SchoolReport\bin\Debug\System.Data.SQLite.Linq.dll
+C:\Users\GABERA\Desktop\SchoolReport\SchoolReport\bin\Debug\EntityFramework.xml
+C:\Users\GABERA\Desktop\SchoolReport\SchoolReport\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\GABERA\Desktop\SchoolReport\SchoolReport\bin\Debug\System.Data.SQLite.xml
+C:\Users\GABERA\Desktop\SchoolReport\SchoolReport\obj\Debug\App.baml
+C:\Users\GABERA\Desktop\SchoolReport\SchoolReport\obj\Debug\MainWindow.baml
+C:\Users\GABERA\Desktop\SchoolReport\SchoolReport\obj\Debug\Style\CtrlTabControl.baml
+C:\Users\GABERA\Desktop\SchoolReport\SchoolReport\obj\Debug\Style\CtrlTabItem.baml
+C:\Users\GABERA\Desktop\SchoolReport\SchoolReport\obj\Debug\Views\NoteView.baml
+C:\Users\GABERA\Desktop\SchoolReport\SchoolReport\obj\Debug\Views\ReportView.baml
+C:\Users\GABERA\Desktop\SchoolReport\SchoolReport\obj\Debug\Views\StatusView.baml
+C:\Users\GABERA\Desktop\SchoolReport\SchoolReport\obj\Debug\Views\testestest.baml
+C:\Users\GABERA\Desktop\SchoolReport\SchoolReport\obj\Debug\SchoolReport.g.resources
+C:\Users\GABERA\Desktop\SchoolReport\SchoolReport\obj\Debug\SchoolReport.Lookup.IconLookup.resources
+C:\Users\GABERA\Desktop\SchoolReport\SchoolReport\obj\Debug\SchoolReport.Properties.Resources.resources
+C:\Users\GABERA\Desktop\SchoolReport\SchoolReport\obj\Debug\SchoolReport.csproj.GenerateResource.cache
+C:\Users\GABERA\Desktop\SchoolReport\SchoolReport\obj\Debug\SchoolReport.csproj.CoreCompileInputs.cache
+C:\Users\GABERA\Desktop\SchoolReport\SchoolReport\obj\Debug\SchoolRe.259947AC.Up2Date
+C:\Users\GABERA\Documents\Nouveau dossier\SchoolReport\SchoolReport\obj\Debug\SchoolReport.csproj.AssemblyReference.cache
+C:\Users\GABERA\Documents\Nouveau dossier\SchoolReport\SchoolReport\bin\Debug\SchoolReport.exe.config
+C:\Users\GABERA\Documents\Nouveau dossier\SchoolReport\SchoolReport\bin\Debug\SchoolReport.exe
+C:\Users\GABERA\Documents\Nouveau dossier\SchoolReport\SchoolReport\bin\Debug\SchoolReport.pdb
+C:\Users\GABERA\Documents\Nouveau dossier\SchoolReport\SchoolReport\bin\Debug\EntityFramework.dll
+C:\Users\GABERA\Documents\Nouveau dossier\SchoolReport\SchoolReport\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\GABERA\Documents\Nouveau dossier\SchoolReport\SchoolReport\bin\Debug\System.Data.SQLite.dll
+C:\Users\GABERA\Documents\Nouveau dossier\SchoolReport\SchoolReport\bin\Debug\System.Data.SQLite.EF6.dll
+C:\Users\GABERA\Documents\Nouveau dossier\SchoolReport\SchoolReport\bin\Debug\System.Data.SQLite.Linq.dll
+C:\Users\GABERA\Documents\Nouveau dossier\SchoolReport\SchoolReport\bin\Debug\EntityFramework.xml
+C:\Users\GABERA\Documents\Nouveau dossier\SchoolReport\SchoolReport\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\GABERA\Documents\Nouveau dossier\SchoolReport\SchoolReport\bin\Debug\System.Data.SQLite.xml
+C:\Users\GABERA\Documents\Nouveau dossier\SchoolReport\SchoolReport\obj\Debug\SchoolReport.csproj.ResolveComReference.cache
+C:\Users\GABERA\Documents\Nouveau dossier\SchoolReport\SchoolReport\obj\Debug\Style\ButtonStyle.baml
+C:\Users\GABERA\Documents\Nouveau dossier\SchoolReport\SchoolReport\obj\Debug\Style\MainStyle.baml
+C:\Users\GABERA\Documents\Nouveau dossier\SchoolReport\SchoolReport\obj\Debug\Style\SideBarStyleButton.baml
+C:\Users\GABERA\Documents\Nouveau dossier\SchoolReport\SchoolReport\obj\Debug\MainWindow.g.cs
+C:\Users\GABERA\Documents\Nouveau dossier\SchoolReport\SchoolReport\obj\Debug\Views\NoteView.g.cs
+C:\Users\GABERA\Documents\Nouveau dossier\SchoolReport\SchoolReport\obj\Debug\Views\ReportView.g.cs
+C:\Users\GABERA\Documents\Nouveau dossier\SchoolReport\SchoolReport\obj\Debug\Views\StatusView.g.cs
+C:\Users\GABERA\Documents\Nouveau dossier\SchoolReport\SchoolReport\obj\Debug\Views\testestest.g.cs
+C:\Users\GABERA\Documents\Nouveau dossier\SchoolReport\SchoolReport\obj\Debug\App.g.cs
+C:\Users\GABERA\Documents\Nouveau dossier\SchoolReport\SchoolReport\obj\Debug\GeneratedInternalTypeHelper.g.cs
+C:\Users\GABERA\Documents\Nouveau dossier\SchoolReport\SchoolReport\obj\Debug\SchoolReport_MarkupCompile.cache
+C:\Users\GABERA\Documents\Nouveau dossier\SchoolReport\SchoolReport\obj\Debug\SchoolReport_MarkupCompile.lref
+C:\Users\GABERA\Documents\Nouveau dossier\SchoolReport\SchoolReport\obj\Debug\App.baml
+C:\Users\GABERA\Documents\Nouveau dossier\SchoolReport\SchoolReport\obj\Debug\MainWindow.baml
+C:\Users\GABERA\Documents\Nouveau dossier\SchoolReport\SchoolReport\obj\Debug\Style\CtrlTabControl.baml
+C:\Users\GABERA\Documents\Nouveau dossier\SchoolReport\SchoolReport\obj\Debug\Style\CtrlTabItem.baml
+C:\Users\GABERA\Documents\Nouveau dossier\SchoolReport\SchoolReport\obj\Debug\Views\NoteView.baml
+C:\Users\GABERA\Documents\Nouveau dossier\SchoolReport\SchoolReport\obj\Debug\Views\ReportView.baml
+C:\Users\GABERA\Documents\Nouveau dossier\SchoolReport\SchoolReport\obj\Debug\Views\StatusView.baml
+C:\Users\GABERA\Documents\Nouveau dossier\SchoolReport\SchoolReport\obj\Debug\Views\testestest.baml
+C:\Users\GABERA\Documents\Nouveau dossier\SchoolReport\SchoolReport\obj\Debug\SchoolReport.g.resources
+C:\Users\GABERA\Documents\Nouveau dossier\SchoolReport\SchoolReport\obj\Debug\SchoolReport.Lookup.IconLookup.resources
+C:\Users\GABERA\Documents\Nouveau dossier\SchoolReport\SchoolReport\obj\Debug\SchoolReport.Properties.Resources.resources
+C:\Users\GABERA\Documents\Nouveau dossier\SchoolReport\SchoolReport\obj\Debug\SchoolReport.csproj.GenerateResource.cache
+C:\Users\GABERA\Documents\Nouveau dossier\SchoolReport\SchoolReport\obj\Debug\SchoolReport.csproj.CoreCompileInputs.cache
+C:\Users\GABERA\Documents\Nouveau dossier\SchoolReport\SchoolReport\obj\Debug\SchoolRe.259947AC.Up2Date
+C:\Users\GABERA\Documents\Nouveau dossier\SchoolReport\SchoolReport\obj\Debug\SchoolReport.exe
+C:\Users\GABERA\Documents\Nouveau dossier\SchoolReport\SchoolReport\obj\Debug\SchoolReport.pdb
+C:\Users\GABERA\Videos\SchoolReport\SchoolReport\bin\Debug\SchoolReport.exe.config
+C:\Users\GABERA\Videos\SchoolReport\SchoolReport\bin\Debug\SchoolReport.exe
+C:\Users\GABERA\Videos\SchoolReport\SchoolReport\bin\Debug\SchoolReport.pdb
+C:\Users\GABERA\Videos\SchoolReport\SchoolReport\bin\Debug\EntityFramework.dll
+C:\Users\GABERA\Videos\SchoolReport\SchoolReport\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\GABERA\Videos\SchoolReport\SchoolReport\bin\Debug\System.Data.SQLite.dll
+C:\Users\GABERA\Videos\SchoolReport\SchoolReport\bin\Debug\System.Data.SQLite.EF6.dll
+C:\Users\GABERA\Videos\SchoolReport\SchoolReport\bin\Debug\System.Data.SQLite.Linq.dll
+C:\Users\GABERA\Videos\SchoolReport\SchoolReport\bin\Debug\EntityFramework.xml
+C:\Users\GABERA\Videos\SchoolReport\SchoolReport\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\GABERA\Videos\SchoolReport\SchoolReport\bin\Debug\System.Data.SQLite.xml
+C:\Users\GABERA\Videos\SchoolReport\SchoolReport\obj\Debug\SchoolReport.csproj.AssemblyReference.cache
+C:\Users\GABERA\Videos\SchoolReport\SchoolReport\obj\Debug\SchoolReport.exe.config
+C:\Users\GABERA\Videos\SchoolReport\SchoolReport\obj\Debug\SchoolReport.csproj.ResolveComReference.cache
+C:\Users\GABERA\Videos\SchoolReport\SchoolReport\obj\Debug\Style\ButtonStyle.baml
+C:\Users\GABERA\Videos\SchoolReport\SchoolReport\obj\Debug\Style\MainStyle.baml
+C:\Users\GABERA\Videos\SchoolReport\SchoolReport\obj\Debug\Style\SideBarStyleButton.baml
+C:\Users\GABERA\Videos\SchoolReport\SchoolReport\obj\Debug\MainWindow.g.cs
+C:\Users\GABERA\Videos\SchoolReport\SchoolReport\obj\Debug\Views\NoteView.g.cs
+C:\Users\GABERA\Videos\SchoolReport\SchoolReport\obj\Debug\Views\ReportView.g.cs
+C:\Users\GABERA\Videos\SchoolReport\SchoolReport\obj\Debug\Views\StatusView.g.cs
+C:\Users\GABERA\Videos\SchoolReport\SchoolReport\obj\Debug\Views\testestest.g.cs
+C:\Users\GABERA\Videos\SchoolReport\SchoolReport\obj\Debug\App.g.cs
+C:\Users\GABERA\Videos\SchoolReport\SchoolReport\obj\Debug\GeneratedInternalTypeHelper.g.cs
+C:\Users\GABERA\Videos\SchoolReport\SchoolReport\obj\Debug\SchoolReport_MarkupCompile.cache
+C:\Users\GABERA\Videos\SchoolReport\SchoolReport\obj\Debug\SchoolReport_MarkupCompile.lref
+C:\Users\GABERA\Videos\SchoolReport\SchoolReport\obj\Debug\App.baml
+C:\Users\GABERA\Videos\SchoolReport\SchoolReport\obj\Debug\MainWindow.baml
+C:\Users\GABERA\Videos\SchoolReport\SchoolReport\obj\Debug\Style\CtrlTabControl.baml
+C:\Users\GABERA\Videos\SchoolReport\SchoolReport\obj\Debug\Style\CtrlTabItem.baml
+C:\Users\GABERA\Videos\SchoolReport\SchoolReport\obj\Debug\Views\NoteView.baml
+C:\Users\GABERA\Videos\SchoolReport\SchoolReport\obj\Debug\Views\ReportView.baml
+C:\Users\GABERA\Videos\SchoolReport\SchoolReport\obj\Debug\Views\StatusView.baml
+C:\Users\GABERA\Videos\SchoolReport\SchoolReport\obj\Debug\Views\testestest.baml
+C:\Users\GABERA\Videos\SchoolReport\SchoolReport\obj\Debug\SchoolReport.g.resources
+C:\Users\GABERA\Videos\SchoolReport\SchoolReport\obj\Debug\SchoolReport.Lookup.IconLookup.resources
+C:\Users\GABERA\Videos\SchoolReport\SchoolReport\obj\Debug\SchoolReport.Properties.Resources.resources
+C:\Users\GABERA\Videos\SchoolReport\SchoolReport\obj\Debug\SchoolReport.csproj.GenerateResource.cache
+C:\Users\GABERA\Videos\SchoolReport\SchoolReport\obj\Debug\SchoolReport.csproj.CoreCompileInputs.cache
+C:\Users\GABERA\Videos\SchoolReport\SchoolReport\obj\Debug\SchoolRe.259947AC.Up2Date
+C:\Users\GABERA\Videos\SchoolReport\SchoolReport\obj\Debug\SchoolReport.exe
+C:\Users\GABERA\Videos\SchoolReport\SchoolReport\obj\Debug\SchoolReport.pdb
+C:\NET\WIN 11\Videos\SchoolReport\SchoolReport\obj\Debug\SchoolReport.csproj.AssemblyReference.cache
+C:\NET\WIN 11\Videos\SchoolReport\SchoolReport\obj\Debug\SchoolReport.exe
+C:\NET\WIN 11\Videos\SchoolReport\SchoolReport\obj\Debug\SchoolReport.pdb

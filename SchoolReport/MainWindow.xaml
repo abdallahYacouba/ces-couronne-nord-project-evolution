@@ -1,0 +1,145 @@
+﻿<Window x:Class="SchoolReport.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:SchoolReport"
+        mc:Ignorable="d"
+        Title="Bulletin" WindowState="Maximized">
+
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="120"/>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="auto"/>
+        </Grid.ColumnDefinitions>
+        <Border Background="#217346" Grid.Column="0"
+                BorderThickness="0 0 1 0">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="50"/>
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="auto"/>
+                </Grid.RowDefinitions>
+                <TextBlock />
+                <Border BorderThickness="0,0,1,0" Grid.Row="1">
+                    <ItemsControl ItemsSource="{Binding SideBarMenuNavigation}">
+                        <ItemsControl.ItemTemplate>
+                            <DataTemplate>
+                                <RadioButton Style="{StaticResource MenuRadioButtonStyle}"
+                                     Command="{Binding Command}"
+                                     GroupName="Menu"/>
+                            </DataTemplate>
+                        </ItemsControl.ItemTemplate>
+                    </ItemsControl>
+                </Border>
+                <!--<StackPanel Orientation="Vertical"
+                            Grid.Row="1">
+                    --><!--<Button Content="Student" Padding="5" Margin="0 0 0 10" />--><!--
+                    <Button Content="notes" 
+                            DataContext="{Binding NoteControl}" 
+                            Command="{Binding Command}"
+                            Style="{StaticResource SidebarStyle}"/>
+                    <Button Content="Bulletin" 
+                            DataContext="{Binding ReportControl}" 
+                            Command="{Binding Command}" 
+                            Style="{StaticResource SidebarStyle}"/>
+                </StackPanel>-->
+                <Button Grid.Row="2"
+                        Margin="0 0 0 15"
+                        DataContext="{Binding SettingAppControl}"
+                        Command="{Binding Command}"
+                        Style="{StaticResource SettingStyle}"/>
+            </Grid>
+        </Border>
+        
+        <Border Grid.Column="1"   
+                Background="#f3f3f3">
+            <ContentPresenter Content="{Binding Container}" Margin="15 0 0 0"/>
+        </Border>
+        <Border Grid.Column="2"
+                Width="450"
+                Margin="0" BorderThickness="1 0 0 0" BorderBrush="#FFCECECE"
+                Background="#f3f3f3"
+                Visibility="{Binding ConfigurePanelState, UpdateSourceTrigger=PropertyChanged}">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="70"/>
+                    <RowDefinition/>
+                    <RowDefinition Height="40"/>
+                </Grid.RowDefinitions>
+                <Border BorderBrush="#FFCECECE" BorderThickness="0 0 0 1"/>
+                <Grid Grid.Row="0">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="auto"/>
+                    </Grid.ColumnDefinitions>
+                    <TextBlock Text="Parametrage d'infromation d'école" Margin="20"
+                               VerticalAlignment="Center" FontSize="16"/>
+                    <Button Grid.Column="1" Content="X" Command="{Binding ClosePanlConfigure}"
+                        Width="20" Height="20" HorizontalAlignment="Right" Margin="0 0 10 0"/>
+                </Grid>
+                <Grid Grid.Row="1" 
+                      Margin="20 20 0 0">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="160"/>
+                        <ColumnDefinition Width="5"/>
+                    </Grid.ColumnDefinitions>
+                    <StackPanel Orientation="Vertical" >
+                        <TextBlock Margin="0 8 0 3">Status<Run Foreground="red">*</Run></TextBlock>
+                        <TextBox HorizontalAlignment="Left" x:Name="SampleTextBox" 
+                                 Width="250" Height="28" VerticalContentAlignment="Center"
+                                 Text="{Binding Path=School.Status, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"/>
+
+                        <TextBlock Margin="0 8 0 3">Nom de L'étabissement<Run Foreground="red">*</Run></TextBlock>
+                        <TextBox HorizontalAlignment="Left" x:Name="SamplTextBox" 
+                                 Width="250" Height="28" VerticalContentAlignment="Center"
+                                 Text="{Binding Path=School.DisplayName ,Mode=TwoWay,UpdateSourceTrigger=PropertyChanged}"/>
+
+                        <TextBlock Margin="0 8 0 3">Direction Régionale<Run Foreground="red">*</Run></TextBlock>
+                        <TextBox HorizontalAlignment="Left" 
+                                 Width="250" Height="28" VerticalContentAlignment="Center"
+                                 Text="{Binding Path=School.Direction,Mode=TwoWay,UpdateSourceTrigger=PropertyChanged}"/>
+
+                        <TextBlock Margin="0 8 0 3">Inspection<Run Foreground="red">*</Run></TextBlock>
+                        <TextBox HorizontalAlignment="Left" 
+                                 Width="250" Height="28" VerticalContentAlignment="Center"
+                                 Text="{Binding Path=School.Inspection,Mode=TwoWay,UpdateSourceTrigger=PropertyChanged}"/>
+
+                        <TextBlock Margin="0 8 0 3">Téléphone<Run Foreground="red">*</Run></TextBlock>
+                        <TextBox HorizontalAlignment="Left" 
+                                 Width="250" Height="28" VerticalContentAlignment="Center"
+                                 Text="{Binding Path=School.Phone1, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"/>
+
+                        <TextBlock Margin="0 8 0 3">E-mail<Run Foreground="red">*</Run></TextBlock>
+                        <TextBox HorizontalAlignment="Left" 
+                                 Width="250" Height="28" VerticalContentAlignment="Center"
+                                 Text="{Binding Path=School.Email, Mode=TwoWay,UpdateSourceTrigger=PropertyChanged}"/>
+
+                        <TextBlock Margin="0 8 0 3">Nom du Directeur<Run Foreground="red">*</Run></TextBlock>
+                        <TextBox HorizontalAlignment="Left" 
+                                 Width="250" Height="28" VerticalContentAlignment="Center"
+                                 Text="{Binding Path=School.Director}"/>
+                    </StackPanel>
+                    <Border Grid.Column="1" HorizontalAlignment="Center" 
+                            VerticalAlignment="Top" Margin="0 26 0 0"
+                            BorderThickness="0.2" BorderBrush="#FFCECECE" Height="140">
+                        <StackPanel>
+                            <!--<Image x:Name="imgLogo" Width="150" Height="116" Source="{Binding Path=School.ImagePathUrl}"/>-->
+                            <Image x:Name="imgLogo" Width="150" Height="116" Source="{Binding SchoolLogo}"/>
+                            <Button x:Name="BtnLogo" Content="Logo"
+                                    HorizontalContentAlignment="Center" 
+                                    FontWeight="Medium" Command="{Binding UploadLogo}"/>
+                        </StackPanel>
+                    </Border>
+                </Grid>
+                <Border  Grid.Row="2" Background="#FFCECECE">
+                    <Button Content="Valider" Height="25" Width="100" HorizontalAlignment="Left"
+                            Margin=" 20 0 0 0" Command="{Binding AddSchoolInformation}"/>
+                </Border>
+            </Grid>
+        </Border>
+        
+    </Grid>
+</Window>

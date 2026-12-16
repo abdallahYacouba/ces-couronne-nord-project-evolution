@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<matieres>
+	<matiere displayname="Français"/>
+	<matiere displayname="Anglais"/>
+	<matiere displayname="Arabe"/>
+	<matiere displayname="Philosophie"/>
+	<matiere displayname="H.Géo"/>
+	<matiere displayname="Maths"/>
+	<matiere displayname="P.Chimie"/>
+	<matiere displayname="SVT"/>
+	<matiere displayname="EFS"/>
+	<matiere displayname="EPS"/>
+	<matiere displayname="Conduite"/>
+</matieres>

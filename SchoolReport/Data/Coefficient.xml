@@ -1,0 +1,153 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<niveaux>
+	<niveau displayname="6ème">
+		<disciplines>
+			<discipline displayname="Français" coefficient="4"/>
+			<discipline displayname="Anglais" coefficient="2"/>
+			<discipline displayname="Arabe" coefficient="3"/>
+			<discipline displayname="Philosophie" coefficient="1"/>
+			<discipline displayname="H.Géo" coefficient="2"/>
+			<discipline displayname="Maths" coefficient="3"/>
+			<discipline displayname="P.Chimie" coefficient="2"/>
+			<discipline displayname="SVT" coefficient="2"/>
+			<discipline displayname="EFS" coefficient="1"/>
+			<discipline displayname="EPS" coefficient="1"/>
+			<discipline displayname="_Conduite" coefficient="1"/>
+		</disciplines>
+	</niveau>
+	<niveau displayname="5ème">
+		<disciplines>
+			<discipline displayname="Français" coefficient="4"/>
+			<discipline displayname="Anglais" coefficient="2"/>
+			<discipline displayname="Arabe" coefficient="3"/>
+			<discipline displayname="Philosophie" coefficient="1"/>
+			<discipline displayname="H.Géo" coefficient="2"/>
+			<discipline displayname="Maths" coefficient="3"/>
+			<discipline displayname="P.Chimie" coefficient="2"/>
+			<discipline displayname="SVT" coefficient="2"/>
+			<discipline displayname="EFS" coefficient="1"/>
+			<discipline displayname="EPS" coefficient="1"/>
+			<discipline displayname="_Conduite" coefficient="1"/>
+		</disciplines>
+	</niveau>
+	<niveau displayname="4ème">
+		<disciplines>
+			<discipline displayname="Français" coefficient="4"/>
+			<discipline displayname="Anglais" coefficient="2"/>
+			<discipline displayname="Arabe" coefficient="3"/>
+			<discipline displayname="Philosophie" coefficient="1"/>
+			<discipline displayname="H.Géo" coefficient="2"/>
+			<discipline displayname="Maths" coefficient="3"/>
+			<discipline displayname="P.Chimie" coefficient="2"/>
+			<discipline displayname="SVT" coefficient="2"/>
+			<discipline displayname="EFS" coefficient="1"/>
+			<discipline displayname="EPS" coefficient="1"/>
+			<discipline displayname="_Conduite" coefficient="1"/>
+		</disciplines>
+	</niveau>
+	<niveau displayname="3ème">
+		<disciplines>
+			<discipline displayname="Français" coefficient="4"/>
+			<discipline displayname="Anglais" coefficient="2"/>
+			<discipline displayname="Arabe" coefficient="3"/>
+			<discipline displayname="Philosophie" coefficient="1"/>
+			<discipline displayname="H.Géo" coefficient="2"/>
+			<discipline displayname="Maths" coefficient="3"/>
+			<discipline displayname="P.Chimie" coefficient="2"/>
+			<discipline displayname="SVT" coefficient="2"/>
+			<discipline displayname="EFS" coefficient="1"/>
+			<discipline displayname="EPS" coefficient="1"/>
+			<discipline displayname="_Conduite" coefficient="1"/>
+		</disciplines>
+	</niveau>
+	<niveau displayname="2nd A">
+		<disciplines>
+			<discipline displayname="Français" coefficient="4"/>
+			<discipline displayname="Anglais" coefficient="3"/>
+			<discipline displayname="Arabe" coefficient="3"/>
+			<discipline displayname="Philosophie" coefficient="0"/>
+			<discipline displayname="H.Géo" coefficient="2"/>
+			<discipline displayname="Maths" coefficient="3"/>
+			<discipline displayname="P.Chimie" coefficient="2"/>
+			<discipline displayname="SVT" coefficient="2"/>
+			<discipline displayname="EFS" coefficient="1"/>
+			<discipline displayname="EPS" coefficient="1"/>
+			<discipline displayname="_Conduite" coefficient="1"/>
+		</disciplines>
+	</niveau>
+	<niveau displayname="2nd C">
+		<disciplines>
+			<discipline displayname="Français" coefficient="3"/>
+			<discipline displayname="Anglais" coefficient="2"/>
+			<discipline displayname="Arabe" coefficient="0"/>
+			<discipline displayname="Philosophie" coefficient="0"/>
+			<discipline displayname="H.Géo" coefficient="2"/>
+			<discipline displayname="Maths" coefficient="4"/>
+			<discipline displayname="P.Chimie" coefficient="4"/>
+			<discipline displayname="SVT" coefficient="3"/>
+			<discipline displayname="EFS" coefficient="1"/>
+			<discipline displayname="EPS" coefficient="1"/>
+			<discipline displayname="_Conduite" coefficient="1"/>
+		</disciplines>
+	</niveau>
+	<niveau displayname="1er A">
+		<disciplines>
+			<discipline displayname="Français" coefficient="4"/>
+			<discipline displayname="Anglais" coefficient="3"/>
+			<discipline displayname="Arabe" coefficient="3"/>
+			<discipline displayname="Philosophie" coefficient="1"/>
+			<discipline displayname="H.Géo" coefficient="2"/>
+			<discipline displayname="Maths" coefficient="3"/>
+			<discipline displayname="P.Chimie" coefficient="2"/>
+			<discipline displayname="SVT" coefficient="2"/>
+			<discipline displayname="EFS" coefficient="1"/>
+			<discipline displayname="EPS" coefficient="1"/>
+			<discipline displayname="_Conduite" coefficient="1"/>
+		</disciplines>
+	</niveau>
+	<niveau displayname="1er D">
+		<disciplines>
+			<discipline displayname="Français" coefficient="3"/>
+			<discipline displayname="Anglais" coefficient="2"/>
+			<discipline displayname="Arabe" coefficient="3"/>
+			<discipline displayname="Philosophie" coefficient="1"/>
+			<discipline displayname="H.Géo" coefficient="2"/>
+			<discipline displayname="Maths" coefficient="4"/>
+			<discipline displayname="P.Chimie" coefficient="4"/>
+			<discipline displayname="SVT" coefficient="4"/>
+			<discipline displayname="EFS" coefficient="1"/>
+			<discipline displayname="EPS" coefficient="1"/>
+			<discipline displayname="_Conduite" coefficient="1"/>
+		</disciplines>
+	</niveau>
+	<niveau displayname="TA">
+		<disciplines>
+			<discipline displayname="Français" coefficient="4"/>
+			<discipline displayname="Anglais" coefficient="3"/>
+			<discipline displayname="Arabe" coefficient="3"/>
+			<discipline displayname="Philosophie" coefficient="4"/>
+			<discipline displayname="H.Géo" coefficient="3"/>
+			<discipline displayname="Maths" coefficient="2"/>
+			<discipline displayname="P.Chimie" coefficient="0"/>
+			<discipline displayname="SVT" coefficient="0"/>
+			<discipline displayname="EFS" coefficient="1"/>
+			<discipline displayname="EPS" coefficient="1"/>
+			<discipline displayname="_Conduite" coefficient="1"/>
+		</disciplines>
+	</niveau>
+	<niveau displayname="TD">
+		<disciplines>
+			<discipline displayname="Français" coefficient="3"/>
+			<discipline displayname="Anglais" coefficient="2"/>
+			<discipline displayname="Arabe" coefficient="0"/>
+			<discipline displayname="Philosophie" coefficient="2"/>
+			<discipline displayname="H.Géo" coefficient="2"/>
+			<discipline displayname="Maths" coefficient="5"/>
+			<discipline displayname="P.Chimie" coefficient="5"/>
+			<discipline displayname="SVT" coefficient="5"/>
+			<discipline displayname="EFS" coefficient="1"/>
+			<discipline displayname="EPS" coefficient="1"/>
+			<discipline displayname="_Conduite" coefficient="1"/>
+		</disciplines>
+	</niveau>
+</niveaux>

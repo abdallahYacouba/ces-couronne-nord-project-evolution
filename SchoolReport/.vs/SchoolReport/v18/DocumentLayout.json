@@ -1,0 +1,61 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\NET\\WIN 11\\Videos\\SchoolReport\\SchoolReport\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DC06B1CE-2F60-4335-BC90-9F1BAB0ADEF8}|SchoolReport.csproj|c:\\net\\win 11\\videos\\schoolreport\\schoolreport\\views\\testestest.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DC06B1CE-2F60-4335-BC90-9F1BAB0ADEF8}|SchoolReport.csproj|solutionrelative:views\\testestest.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC06B1CE-2F60-4335-BC90-9F1BAB0ADEF8}|SchoolReport.csproj|c:\\net\\win 11\\videos\\schoolreport\\schoolreport\\dataaccess\\reportrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC06B1CE-2F60-4335-BC90-9F1BAB0ADEF8}|SchoolReport.csproj|solutionrelative:dataaccess\\reportrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 387,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "testestest.xaml",
+              "DocumentMoniker": "C:\\NET\\WIN 11\\Videos\\SchoolReport\\SchoolReport\\Views\\testestest.xaml",
+              "RelativeDocumentMoniker": "Views\\testestest.xaml",
+              "ToolTip": "C:\\NET\\WIN 11\\Videos\\SchoolReport\\SchoolReport\\Views\\testestest.xaml",
+              "RelativeToolTip": "Views\\testestest.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-10-20T14:56:49.199Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ReportRepository.cs",
+              "DocumentMoniker": "C:\\NET\\WIN 11\\Videos\\SchoolReport\\SchoolReport\\DataAccess\\ReportRepository.cs",
+              "RelativeDocumentMoniker": "DataAccess\\ReportRepository.cs",
+              "ToolTip": "C:\\NET\\WIN 11\\Videos\\SchoolReport\\SchoolReport\\DataAccess\\ReportRepository.cs",
+              "RelativeToolTip": "DataAccess\\ReportRepository.cs",
+              "ViewState": "AgIAAD4CAAAAAAAAAAAAAGgAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-20T14:52:44.119Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

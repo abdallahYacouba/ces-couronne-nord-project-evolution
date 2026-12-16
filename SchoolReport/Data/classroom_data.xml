@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<classrooms>
+	<classroom displayname="R1"/>
+	<classroom displayname="R2"/>
+	<classroom displayname="C"/>
+	<classroom displayname="A"/>
+	<classroom displayname="D"/>
+	<classroom displayname="."/>
+</classrooms>
